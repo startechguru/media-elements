@@ -1,9 +1,9 @@
 import { Metadata } from 'next';
-import HlsVideo from 'hls-video-element/react';
+import MuxVideo from '@mux/mux-video-react';
 import Player from './player';
 
 export const metadata: Metadata = {
-  title: 'HLS Video Element - Media Elements',
+  title: 'Mux Video - Media Elements',
 };
 
 export default function Page() {
@@ -11,9 +11,9 @@ export default function Page() {
     <>
       <section>
         <Player
-          as={HlsVideo}
+          as={MuxVideo}
           className="video"
-          src="https://stream.mux.com/jtWZbHQ013SLyISc9LbIGn8f4c3lWan00qOkoPMZEXmcU.m3u8"
+          playbackId="jtWZbHQ013SLyISc9LbIGn8f4c3lWan00qOkoPMZEXmcU"
           poster="https://image.mux.com/jtWZbHQ013SLyISc9LbIGn8f4c3lWan00qOkoPMZEXmcU/thumbnail.webp?time=0"
           controls
           crossOrigin=""
