@@ -1,5 +1,31 @@
 # Changelog
 
+## [0.7.0](https://github.com/startechguru/media-elements/compare/shaka-video-element-v0.6.21...shaka-video-element@0.7.0) (2026-03-15)
+
+
+### Features
+
+* add better CJS + types support ([#66](https://github.com/startechguru/media-elements/issues/66)) ([7077bfb](https://github.com/startechguru/media-elements/commit/7077bfb7b1934a97f1b0f037641b04b0679b869d)), closes [#44](https://github.com/startechguru/media-elements/issues/44)
+* add shaka-video ([#14](https://github.com/startechguru/media-elements/issues/14)) ([52e12a8](https://github.com/startechguru/media-elements/commit/52e12a8442316303666cf98bca97bf9809f8984c))
+* use ce-la-react, fix React 19 issues ([#61](https://github.com/startechguru/media-elements/issues/61)) ([c4b12c6](https://github.com/startechguru/media-elements/commit/c4b12c650462f1d76fafa575b830bbcc7e59a770))
+
+
+### Bug Fixes
+
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* updated shaka player to latest version ([#97](https://github.com/startechguru/media-elements/issues/97)) ([722a864](https://github.com/startechguru/media-elements/commit/722a8644c4b8f1d178f33a26b75ed3ab2ad5c634))
+* upgrade dependencies ([#130](https://github.com/startechguru/media-elements/issues/130)) ([27fde84](https://github.com/startechguru/media-elements/commit/27fde8426084d9d65af09c1f978959debea8ba78))
+* upgrade dependencies ([#24](https://github.com/startechguru/media-elements/issues/24)) ([3b275d5](https://github.com/startechguru/media-elements/commit/3b275d58e6ac24db8bb1b9309b477e9ee13e3f1e))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * custom-media-element bumped from ^1.4.5 to ^1.5.0
+  * devDependencies
+    * build-react-wrapper bumped from ^0.2.4 to ^0.3.0
+
 ## [0.6.21](https://github.com/muxinc/media-elements/compare/shaka-video-element@0.6.20...shaka-video-element@0.6.21) (2025-11-25)
 
 

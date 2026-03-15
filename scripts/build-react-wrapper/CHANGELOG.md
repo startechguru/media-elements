@@ -1,5 +1,33 @@
 # Changelog
 
+## [0.3.0](https://github.com/startechguru/media-elements/compare/build-react-wrapper-v0.2.4...build-react-wrapper@0.3.0) (2026-03-15)
+
+
+### Features
+
+* add better CJS + types support ([#66](https://github.com/startechguru/media-elements/issues/66)) ([7077bfb](https://github.com/startechguru/media-elements/commit/7077bfb7b1934a97f1b0f037641b04b0679b869d)), closes [#44](https://github.com/startechguru/media-elements/issues/44)
+* add config property to vimeo-video ([#88](https://github.com/startechguru/media-elements/issues/88)) ([d634687](https://github.com/startechguru/media-elements/commit/d634687800487347097762c56183d041dd38779c))
+* use ce-la-react, fix React 19 issues ([#61](https://github.com/startechguru/media-elements/issues/61)) ([c4b12c6](https://github.com/startechguru/media-elements/commit/c4b12c650462f1d76fafa575b830bbcc7e59a770))
+
+
+### Bug Fixes
+
+* **build-react-wrapper:** fix suppressHydrationWarning ([b3444f9](https://github.com/startechguru/media-elements/commit/b3444f97d5f99591425a0a3d5c8163b4415a7e02))
+* ce-la-react upgrade ([c8d03f8](https://github.com/startechguru/media-elements/commit/c8d03f8b00853001b2dbfbbf3c1bdee5862ac46c))
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* **custom-media-element:** fix track/source sync ([b3444f9](https://github.com/startechguru/media-elements/commit/b3444f97d5f99591425a0a3d5c8163b4415a7e02))
+* fix suppressHydrationWarning & track/source sync ([#19](https://github.com/startechguru/media-elements/issues/19)) ([b3444f9](https://github.com/startechguru/media-elements/commit/b3444f97d5f99591425a0a3d5c8163b4415a7e02))
+* media element has lowercase event names ([674ee10](https://github.com/startechguru/media-elements/commit/674ee10d6cb4852791b0b01559ec86402f00c5ad))
+* muted prop for react wrappers ([#143](https://github.com/startechguru/media-elements/issues/143)) ([00c06de](https://github.com/startechguru/media-elements/commit/00c06de9c59ad1dfefc4f120a3f727b35e05aa6d))
+* React ref forwarding ([#22](https://github.com/startechguru/media-elements/issues/22)) ([22efb1d](https://github.com/startechguru/media-elements/commit/22efb1d231fb180d75f33c571bfb5457fe612d88))
+* React wrapper types ([#26](https://github.com/startechguru/media-elements/issues/26)) ([b634478](https://github.com/startechguru/media-elements/commit/b6344789ab847af1cd973452452a7ae08e7170b7))
+* **react-wrapper:** make more similar to React ([#10](https://github.com/startechguru/media-elements/issues/10)) ([c529ce2](https://github.com/startechguru/media-elements/commit/c529ce28f64313cb81b9a75c93186f4dbca1f09c))
+* update build-react-wrapper script ([be060f2](https://github.com/startechguru/media-elements/commit/be060f21796a46468b181b0781734f7ea17b0c19))
+* update ce-la-react 0.3.1 ([#157](https://github.com/startechguru/media-elements/issues/157)) ([506bdd3](https://github.com/startechguru/media-elements/commit/506bdd368a099887d485b35f51643fdca7a415bf))
+* update react wrapper ([58fa512](https://github.com/startechguru/media-elements/commit/58fa51241b2be72e17935322b0126fad7eb1e490))
+* Upgrade ce-la-react ([#192](https://github.com/startechguru/media-elements/issues/192)) ([89d81a9](https://github.com/startechguru/media-elements/commit/89d81a95f2288282059696db10fa4e06b744b204))
+* upgrade dependencies ([#130](https://github.com/startechguru/media-elements/issues/130)) ([27fde84](https://github.com/startechguru/media-elements/commit/27fde8426084d9d65af09c1f978959debea8ba78))
+
 ## [0.2.4](https://github.com/muxinc/media-elements/compare/build-react-wrapper@0.2.3...build-react-wrapper@0.2.4) (2025-11-25)
 
 

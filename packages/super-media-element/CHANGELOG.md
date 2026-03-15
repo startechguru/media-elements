@@ -5,6 +5,20 @@
 [1]: https://www.npmjs.com/package/super-media-element?activeTab=versions
 
 
+## [1.5.0](https://github.com/startechguru/media-elements/compare/super-media-element-v1.4.2...super-media-element@1.5.0) (2026-03-15)
+
+
+### Features
+
+* media elements arise 🌱 ([ce7be7d](https://github.com/startechguru/media-elements/commit/ce7be7d8cfff3f286ab1d6970be88754a32e2540))
+
+
+### Bug Fixes
+
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* update build-react-wrapper script ([be060f2](https://github.com/startechguru/media-elements/commit/be060f21796a46468b181b0781734f7ea17b0c19))
+* upgrade dependencies ([#24](https://github.com/startechguru/media-elements/issues/24)) ([3b275d5](https://github.com/startechguru/media-elements/commit/3b275d58e6ac24db8bb1b9309b477e9ee13e3f1e))
+
 ## [1.4.2](https://github.com/muxinc/media-elements/compare/super-media-element@1.4.1...super-media-element@1.4.2) (2024-06-07)
 
 

@@ -5,6 +5,31 @@
 [1]: https://www.npmjs.com/package/castable-video?activeTab=versions
 
 
+## [1.2.0](https://github.com/startechguru/media-elements/compare/castable-video-v1.1.11...castable-video@1.2.0) (2026-03-15)
+
+
+### Features
+
+* **castable-video:** Add castCustomData to send arbitrary custom data to receiver app on load. ([d6f90d3](https://github.com/startechguru/media-elements/commit/d6f90d3b62b8f7d9f5a28776b85b8c8323b6e4ec))
+
+
+### Bug Fixes
+
+* callback on watchAvailability bug ([#106](https://github.com/startechguru/media-elements/issues/106)) ([13b0c6e](https://github.com/startechguru/media-elements/commit/13b0c6e9c518f1e695872408ee917c17c9315541))
+* **castable-video:** Enable playback of HLS videos with .m4s segments ([#89](https://github.com/startechguru/media-elements/issues/89)) ([6ae0aac](https://github.com/startechguru/media-elements/commit/6ae0aace752d85c4ac4d7eaaabb14232027bf79a))
+* **castable-video:** Explicitly set TS segment format to prevent playback stalling ([#162](https://github.com/startechguru/media-elements/issues/162)) ([d0ef559](https://github.com/startechguru/media-elements/commit/d0ef5598e377987f7c917449ce6a7b4e67940868))
+* chrome.cast.isAvailable fatal typeerror ([#15](https://github.com/startechguru/media-elements/issues/15)) ([458d53c](https://github.com/startechguru/media-elements/commit/458d53c35553a4ca11087d617f284c33ef3f1683))
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* media api unresponssive after session error ([#102](https://github.com/startechguru/media-elements/issues/102)) ([132abab](https://github.com/startechguru/media-elements/commit/132abab830af5a4b7c58e34f11f19645a344e892)), closes [#96](https://github.com/startechguru/media-elements/issues/96)
+* no cast framework rq w/ disableremoteplayback ([#72](https://github.com/startechguru/media-elements/issues/72)) ([5b65170](https://github.com/startechguru/media-elements/commit/5b65170eb6c594448d9cf5a2486522ce1ba9e645)), closes [#59](https://github.com/startechguru/media-elements/issues/59)
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * custom-media-element bumped from ~1.4.5 to ~1.5.0
+
 ## [1.1.11](https://github.com/muxinc/media-elements/compare/castable-video@1.1.10...castable-video@1.1.11) (2025-09-24)
 
 

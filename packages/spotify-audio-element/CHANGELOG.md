@@ -5,6 +5,37 @@
 [1]: https://www.npmjs.com/package/spotify-audio-element?activeTab=versions
 
 
+## [2.0.0](https://github.com/startechguru/media-elements/compare/spotify-audio-element-v1.0.4...spotify-audio-element@2.0.0) (2026-03-15)
+
+
+### ⚠ BREAKING CHANGES
+
+* remove attributes in favor of config property
+
+### Features
+
+* add better CJS + types support ([#66](https://github.com/startechguru/media-elements/issues/66)) ([7077bfb](https://github.com/startechguru/media-elements/commit/7077bfb7b1934a97f1b0f037641b04b0679b869d)), closes [#44](https://github.com/startechguru/media-elements/issues/44)
+* add SSR to spotify-audio-element ([75c1abb](https://github.com/startechguru/media-elements/commit/75c1abbc9b61e2674a67c0e1c1c2a9d23c0101d1))
+* media elements arise 🌱 ([ce7be7d](https://github.com/startechguru/media-elements/commit/ce7be7d8cfff3f286ab1d6970be88754a32e2540))
+* use ce-la-react, fix React 19 issues ([#61](https://github.com/startechguru/media-elements/issues/61)) ([c4b12c6](https://github.com/startechguru/media-elements/commit/c4b12c650462f1d76fafa575b830bbcc7e59a770))
+* use config instead of attributes ([#139](https://github.com/startechguru/media-elements/issues/139)) ([ef09046](https://github.com/startechguru/media-elements/commit/ef09046ee2630da55dda231182ae1bcb8eb1138b))
+
+
+### Bug Fixes
+
+* add React SSR in cloudflare-video-element ([40ce5f4](https://github.com/startechguru/media-elements/commit/40ce5f4eae45a12b8050f04f3a71d45cc2ef797d))
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* state issues ([8213a83](https://github.com/startechguru/media-elements/commit/8213a837b21d65f7c238f8426b502bffa7094ce4))
+* update build-react-wrapper script ([be060f2](https://github.com/startechguru/media-elements/commit/be060f21796a46468b181b0781734f7ea17b0c19))
+* update iframe src with config bug ([7beb6f9](https://github.com/startechguru/media-elements/commit/7beb6f9c814f9559acf75a587b580d57bc04488f))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * build-react-wrapper bumped from ^0.2.4 to ^0.3.0
+
 ## [1.0.4](https://github.com/muxinc/media-elements/compare/spotify-audio-element@1.0.3...spotify-audio-element@1.0.4) (2025-11-25)
 
 

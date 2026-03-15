@@ -5,6 +5,32 @@
 [1]: https://www.npmjs.com/package/custom-media-element?activeTab=versions
 
 
+## [1.5.0](https://github.com/startechguru/media-elements/compare/custom-media-element-v1.4.5...custom-media-element@1.5.0) (2026-03-15)
+
+
+### Features
+
+* add SSR to hls and dash video element ([6a67852](https://github.com/startechguru/media-elements/commit/6a67852f456911d5770acdcae7ff3f85639cc84e))
+* media elements arise 🌱 ([ce7be7d](https://github.com/startechguru/media-elements/commit/ce7be7d8cfff3f286ab1d6970be88754a32e2540))
+* use Typescript in custom-media-element ([#51](https://github.com/startechguru/media-elements/issues/51)) ([2416c76](https://github.com/startechguru/media-elements/commit/2416c76f440a40093f967dc7cae4c23bec5e44d6))
+
+
+### Bug Fixes
+
+* always sync media children on slotchange ([#116](https://github.com/startechguru/media-elements/issues/116)) ([c15eb16](https://github.com/startechguru/media-elements/commit/c15eb162fb46e67c0ae010dc2ed8d63d5322bb1f))
+* **build-react-wrapper:** fix suppressHydrationWarning ([b3444f9](https://github.com/startechguru/media-elements/commit/b3444f97d5f99591425a0a3d5c8163b4415a7e02))
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* custom element attribute constructor bug ([c58f2b2](https://github.com/startechguru/media-elements/commit/c58f2b2c5639e4319354bd12d6b323a7a67750d7))
+* **custom-media-element:** fix track/source sync ([b3444f9](https://github.com/startechguru/media-elements/commit/b3444f97d5f99591425a0a3d5c8163b4415a7e02))
+* fix suppressHydrationWarning & track/source sync ([#19](https://github.com/startechguru/media-elements/issues/19)) ([b3444f9](https://github.com/startechguru/media-elements/commit/b3444f97d5f99591425a0a3d5c8163b4415a7e02))
+* make types more accurate ([808d7ba](https://github.com/startechguru/media-elements/commit/808d7ba49528c66c4b6f706f3acaadff4ebbfbdb))
+* missing code / changes by AI TS conversion ([#54](https://github.com/startechguru/media-elements/issues/54)) ([7cad03d](https://github.com/startechguru/media-elements/commit/7cad03d1666719dbaa3fc5ae75cb4f4cc9d8c1c2))
+* SSR non video attrs ([#69](https://github.com/startechguru/media-elements/issues/69)) ([25dc473](https://github.com/startechguru/media-elements/commit/25dc473420483923242a07738c1ccaccddd8fd7f))
+* types for mixins ([#111](https://github.com/startechguru/media-elements/issues/111)) ([f54a8b9](https://github.com/startechguru/media-elements/commit/f54a8b978a87760e724d3e62a9405905b105c2a1))
+* update track/source clone attributes ([#49](https://github.com/startechguru/media-elements/issues/49)) ([b9d0b1f](https://github.com/startechguru/media-elements/commit/b9d0b1ff343d3086398690933a1509c95bde7aae))
+* upgrade dependencies ([#24](https://github.com/startechguru/media-elements/issues/24)) ([3b275d5](https://github.com/startechguru/media-elements/commit/3b275d58e6ac24db8bb1b9309b477e9ee13e3f1e))
+* use media slot ([#52](https://github.com/startechguru/media-elements/issues/52)) ([6f5a2e7](https://github.com/startechguru/media-elements/commit/6f5a2e785ee5966e1b5e216aeafe1716126be7a5))
+
 ## [1.4.5](https://github.com/muxinc/media-elements/compare/custom-media-element@1.4.4...custom-media-element@1.4.5) (2025-06-09)
 
 

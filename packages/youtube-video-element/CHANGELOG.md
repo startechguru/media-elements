@@ -5,6 +5,40 @@
 [1]: https://www.npmjs.com/package/youtube-video-element?activeTab=versions
 
 
+## [1.9.0](https://github.com/startechguru/media-elements/compare/youtube-video-element-v1.8.1...youtube-video-element@1.9.0) (2026-03-15)
+
+
+### Features
+
+* add better CJS + types support ([#66](https://github.com/startechguru/media-elements/issues/66)) ([7077bfb](https://github.com/startechguru/media-elements/commit/7077bfb7b1934a97f1b0f037641b04b0679b869d)), closes [#44](https://github.com/startechguru/media-elements/issues/44)
+* Add event dispatch for youtube errors ([#78](https://github.com/startechguru/media-elements/issues/78)) ([e632a21](https://github.com/startechguru/media-elements/commit/e632a21488fc6ec7eec7403c9f53aa9829800da4))
+* Add referrerPolicy support in youtube video ([#189](https://github.com/startechguru/media-elements/issues/189)) ([f34364b](https://github.com/startechguru/media-elements/commit/f34364bc6852d17cf3b5288f4c759296e66e99ed))
+* add SSR to vimeo-video-element ([3b958a8](https://github.com/startechguru/media-elements/commit/3b958a87c1ff0789168564abfeae282cb8df3c0b))
+* add YT config property ([#91](https://github.com/startechguru/media-elements/issues/91)) ([38c398e](https://github.com/startechguru/media-elements/commit/38c398e9e7bdb008daa97da576520c76b41ba2e0))
+* media elements arise 🌱 ([ce7be7d](https://github.com/startechguru/media-elements/commit/ce7be7d8cfff3f286ab1d6970be88754a32e2540))
+* use ce-la-react, fix React 19 issues ([#61](https://github.com/startechguru/media-elements/issues/61)) ([c4b12c6](https://github.com/startechguru/media-elements/commit/c4b12c650462f1d76fafa575b830bbcc7e59a770))
+* **youtube-video:** add playlist support ([#134](https://github.com/startechguru/media-elements/issues/134)) ([efc9430](https://github.com/startechguru/media-elements/commit/efc94305ef627f00e0730fbb903ad2acca4d6cc2))
+* **youtube:** add TextTrack support using Youtube API and add media-tracks integration ([#166](https://github.com/startechguru/media-elements/issues/166)) ([2a2afbd](https://github.com/startechguru/media-elements/commit/2a2afbd361eb9a01b827907da5f189bdb30e66c6))
+
+
+### Bug Fixes
+
+* add React SSR in cloudflare-video-element ([40ce5f4](https://github.com/startechguru/media-elements/commit/40ce5f4eae45a12b8050f04f3a71d45cc2ef797d))
+* add React SSR to youtube-video-element ([81c6695](https://github.com/startechguru/media-elements/commit/81c669577ea6090a198d19919cc6987251adf451))
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* duplicate iframe load ([c7cf5c2](https://github.com/startechguru/media-elements/commit/c7cf5c2f9813acad4982c9dd25dea8747477468f))
+* state issues ([8213a83](https://github.com/startechguru/media-elements/commit/8213a837b21d65f7c238f8426b502bffa7094ce4))
+* update build-react-wrapper script ([be060f2](https://github.com/startechguru/media-elements/commit/be060f21796a46468b181b0781734f7ea17b0c19))
+* **youtube-video-element:** support -nocookie ([#125](https://github.com/startechguru/media-elements/issues/125)) ([179172f](https://github.com/startechguru/media-elements/commit/179172fc5e9e85b9c1d78903558436b91ed5e808))
+* YT config on React (SSR) + config types ([#92](https://github.com/startechguru/media-elements/issues/92)) ([4098891](https://github.com/startechguru/media-elements/commit/4098891f3d67d8045fdb353bff936f9017cc1f0d))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * build-react-wrapper bumped from ^0.2.4 to ^0.3.0
+
 ## [1.8.1](https://github.com/muxinc/media-elements/compare/youtube-video-element@1.8.0...youtube-video-element@1.8.1) (2025-11-25)
 
 

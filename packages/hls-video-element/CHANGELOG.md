@@ -6,6 +6,42 @@
 
 
 
+## [1.6.0](https://github.com/startechguru/media-elements/compare/hls-video-element-v1.5.10...hls-video-element@1.6.0) (2026-03-15)
+
+
+### Features
+
+* add better CJS + types support ([#66](https://github.com/startechguru/media-elements/issues/66)) ([7077bfb](https://github.com/startechguru/media-elements/commit/7077bfb7b1934a97f1b0f037641b04b0679b869d)), closes [#44](https://github.com/startechguru/media-elements/issues/44)
+* add easier way to set hls.js config ([#73](https://github.com/startechguru/media-elements/issues/73)) ([4a1a907](https://github.com/startechguru/media-elements/commit/4a1a907d0aa9ff16cc12e3074a83504e28714961))
+* add SSR to hls and dash video element ([6a67852](https://github.com/startechguru/media-elements/commit/6a67852f456911d5770acdcae7ff3f85639cc84e))
+* media elements arise 🌱 ([ce7be7d](https://github.com/startechguru/media-elements/commit/ce7be7d8cfff3f286ab1d6970be88754a32e2540))
+* use ce-la-react, fix React 19 issues ([#61](https://github.com/startechguru/media-elements/issues/61)) ([c4b12c6](https://github.com/startechguru/media-elements/commit/c4b12c650462f1d76fafa575b830bbcc7e59a770))
+
+
+### Bug Fixes
+
+* add Airplay support to hls-video ([#40](https://github.com/startechguru/media-elements/issues/40)) ([3e312b3](https://github.com/startechguru/media-elements/commit/3e312b31e6ce586df2e6faf3cb52cb17fef3f91b))
+* add React SSR in cloudflare-video-element ([40ce5f4](https://github.com/startechguru/media-elements/commit/40ce5f4eae45a12b8050f04f3a71d45cc2ef797d))
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* hls auto level switch ([#176](https://github.com/startechguru/media-elements/issues/176)) ([8e8a898](https://github.com/startechguru/media-elements/commit/8e8a8983dd1081f7ccc994a975000bd735ef874a))
+* **hls-video-element:** serialize config for SSR ([#128](https://github.com/startechguru/media-elements/issues/128)) ([1de936a](https://github.com/startechguru/media-elements/commit/1de936ae84f294bb4d13dd67cc5617c903fb99ab))
+* Notify Video element the metadata is still loading ([#110](https://github.com/startechguru/media-elements/issues/110)) ([8faec2f](https://github.com/startechguru/media-elements/commit/8faec2f89b103364e502db0940a7c63a417fbcca))
+* race condition, config not being set ([#167](https://github.com/startechguru/media-elements/issues/167)) ([1272708](https://github.com/startechguru/media-elements/commit/12727086fe5ea70498af1ff4c177736fc70a20c3))
+* update build-react-wrapper script ([be060f2](https://github.com/startechguru/media-elements/commit/be060f21796a46468b181b0781734f7ea17b0c19))
+* upgrade dependencies ([#130](https://github.com/startechguru/media-elements/issues/130)) ([27fde84](https://github.com/startechguru/media-elements/commit/27fde8426084d9d65af09c1f978959debea8ba78))
+* upgrade dependencies ([#24](https://github.com/startechguru/media-elements/issues/24)) ([3b275d5](https://github.com/startechguru/media-elements/commit/3b275d58e6ac24db8bb1b9309b477e9ee13e3f1e))
+* upgrade hls.js to 1.6.2 ([#104](https://github.com/startechguru/media-elements/issues/104)) ([b8f2893](https://github.com/startechguru/media-elements/commit/b8f28931168235fd7dda3d6890ae750a0f9fe12f))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * custom-media-element bumped from ^1.4.5 to ^1.5.0
+    * media-tracks bumped from ^0.3.4 to ^0.3.5
+  * devDependencies
+    * build-react-wrapper bumped from ^0.2.4 to ^0.3.0
+
 ## [1.5.10](https://github.com/muxinc/media-elements/compare/hls-video-element@1.5.9...hls-video-element@1.5.10) (2025-11-25)
 
 

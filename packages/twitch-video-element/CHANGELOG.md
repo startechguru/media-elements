@@ -1,5 +1,27 @@
 # Changelog
 
+## [0.2.0](https://github.com/startechguru/media-elements/compare/twitch-video-element-v0.1.6...twitch-video-element@0.2.0) (2026-03-15)
+
+
+### Features
+
+* Add `getVideoPlaybackQuality()` ([#153](https://github.com/startechguru/media-elements/issues/153)) ([b5ee3b7](https://github.com/startechguru/media-elements/commit/b5ee3b71a717671111526fa492e1285e26a9debe))
+* add twitch-video-element ([#137](https://github.com/startechguru/media-elements/issues/137)) ([e67fa9d](https://github.com/startechguru/media-elements/commit/e67fa9de068132bd36ea776ec627e6816e62c2ee))
+
+
+### Bug Fixes
+
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* onVolumeChange returns stale value ([#175](https://github.com/startechguru/media-elements/issues/175)) ([b3e8ee6](https://github.com/startechguru/media-elements/commit/b3e8ee6f9e12285b694bcde6c3538d7bee1392e7))
+* Twitch issue with message handling ([39a763b](https://github.com/startechguru/media-elements/commit/39a763ba2ae8a654029090f932a082ab74c13dff))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * build-react-wrapper bumped from ^0.2.4 to ^0.3.0
+
 ## [0.1.6](https://github.com/muxinc/media-elements/compare/twitch-video-element@0.1.5...twitch-video-element@0.1.6) (2025-11-25)
 
 

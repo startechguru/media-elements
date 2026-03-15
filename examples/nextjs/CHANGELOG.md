@@ -1,5 +1,60 @@
 # Changelog
 
+## [2.0.0](https://github.com/startechguru/media-elements/compare/nextjs-v1.1.10...nextjs@2.0.0) (2026-03-15)
+
+
+### ⚠ BREAKING CHANGES
+
+* remove attributes in favor of config property
+
+### Features
+
+* add event support to React wrappers ([24b1740](https://github.com/startechguru/media-elements/commit/24b17409b0321d0d4624f3e79768941ffcec9831))
+* add shaka-video ([#14](https://github.com/startechguru/media-elements/issues/14)) ([52e12a8](https://github.com/startechguru/media-elements/commit/52e12a8442316303666cf98bca97bf9809f8984c))
+* add twitch-video-element ([#137](https://github.com/startechguru/media-elements/issues/137)) ([e67fa9d](https://github.com/startechguru/media-elements/commit/e67fa9de068132bd36ea776ec627e6816e62c2ee))
+* Create TikTok Video Element ([#133](https://github.com/startechguru/media-elements/issues/133)) ([#145](https://github.com/startechguru/media-elements/issues/145)) ([1bd97d5](https://github.com/startechguru/media-elements/commit/1bd97d5ed130db6a8989e095cabd1ac1ef9867d8))
+* **example:** add mux-video-react ([139ec03](https://github.com/startechguru/media-elements/commit/139ec0334df8339e465a1d8892a6d9e487cd70cf))
+* use ce-la-react, fix React 19 issues ([#61](https://github.com/startechguru/media-elements/issues/61)) ([c4b12c6](https://github.com/startechguru/media-elements/commit/c4b12c650462f1d76fafa575b830bbcc7e59a770))
+* use config instead of attributes ([#139](https://github.com/startechguru/media-elements/issues/139)) ([ef09046](https://github.com/startechguru/media-elements/commit/ef09046ee2630da55dda231182ae1bcb8eb1138b))
+
+
+### Bug Fixes
+
+* add Airplay support to hls-video ([#40](https://github.com/startechguru/media-elements/issues/40)) ([3e312b3](https://github.com/startechguru/media-elements/commit/3e312b31e6ce586df2e6faf3cb52cb17fef3f91b))
+* **build-react-wrapper:** fix suppressHydrationWarning ([b3444f9](https://github.com/startechguru/media-elements/commit/b3444f97d5f99591425a0a3d5c8163b4415a7e02))
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* **custom-media-element:** fix track/source sync ([b3444f9](https://github.com/startechguru/media-elements/commit/b3444f97d5f99591425a0a3d5c8163b4415a7e02))
+* **example:** update colors / favicon ([c3ecfda](https://github.com/startechguru/media-elements/commit/c3ecfda58781c447d020bf65dc98ba21fc79199d))
+* fix suppressHydrationWarning & track/source sync ([#19](https://github.com/startechguru/media-elements/issues/19)) ([b3444f9](https://github.com/startechguru/media-elements/commit/b3444f97d5f99591425a0a3d5c8163b4415a7e02))
+* **hls-video-element:** serialize config for SSR ([#128](https://github.com/startechguru/media-elements/issues/128)) ([1de936a](https://github.com/startechguru/media-elements/commit/1de936ae84f294bb4d13dd67cc5617c903fb99ab))
+* lint issues ([cb2b282](https://github.com/startechguru/media-elements/commit/cb2b282c8cbcdd1cbfa7037583cd1e4c2f717a2c))
+* muted prop for react wrappers ([#143](https://github.com/startechguru/media-elements/issues/143)) ([00c06de](https://github.com/startechguru/media-elements/commit/00c06de9c59ad1dfefc4f120a3f727b35e05aa6d))
+* twitch video element version ([91ea8cb](https://github.com/startechguru/media-elements/commit/91ea8cb8c3d409ad4ea64ab0fd2bdbb3590f4bc3))
+* updating nextjs and react ([#198](https://github.com/startechguru/media-elements/issues/198)) ([f2d48e2](https://github.com/startechguru/media-elements/commit/f2d48e25fbc04b2fb389a21c9b41c3d72e86d940))
+* upgrade dependencies ([#130](https://github.com/startechguru/media-elements/issues/130)) ([27fde84](https://github.com/startechguru/media-elements/commit/27fde8426084d9d65af09c1f978959debea8ba78))
+* upgrade dependencies ([#24](https://github.com/startechguru/media-elements/issues/24)) ([3b275d5](https://github.com/startechguru/media-elements/commit/3b275d58e6ac24db8bb1b9309b477e9ee13e3f1e))
+* version mismatch ([5b05229](https://github.com/startechguru/media-elements/commit/5b0522961c8310fca4f9bd5cb4e09ccbdbbd2624))
+* Vimeo config w/ React SSR + types ([#94](https://github.com/startechguru/media-elements/issues/94)) ([a63fdb6](https://github.com/startechguru/media-elements/commit/a63fdb617053cd3796a349517223a305581e4f64))
+* YT config on React (SSR) + config types ([#92](https://github.com/startechguru/media-elements/issues/92)) ([4098891](https://github.com/startechguru/media-elements/commit/4098891f3d67d8045fdb353bff936f9017cc1f0d))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * cloudflare-video-element bumped from ^1.3.5 to ^1.4.0
+    * dash-video-element bumped from ^0.3.1 to ^0.4.0
+    * hls-video-element bumped from ^1.5.10 to ^1.6.0
+    * jwplayer-video-element bumped from ^1.3.5 to ^1.4.0
+    * shaka-video-element bumped from ^0.6.21 to ^0.7.0
+    * spotify-audio-element bumped from ^1.0.4 to ^2.0.0
+    * tiktok-video-element bumped from ^0.1.2 to ^0.2.0
+    * twitch-video-element bumped from ^0.1.6 to ^0.2.0
+    * videojs-video-element bumped from ^1.4.6 to ^1.5.0
+    * vimeo-video-element bumped from ^1.6.3 to ^1.7.0
+    * wistia-video-element bumped from ^1.3.6 to ^1.4.0
+    * youtube-video-element bumped from ^1.8.1 to ^1.9.0
+
 ## [1.1.10](https://github.com/muxinc/media-elements/compare/nextjs@1.1.9...nextjs@1.1.10) (2025-12-08)
 
 

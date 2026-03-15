@@ -5,6 +5,17 @@
 [1]: https://www.npmjs.com/package/media-tracks?activeTab=versions
 
 
+## [0.3.5](https://github.com/startechguru/media-elements/compare/media-tracks-v0.3.4...media-tracks@0.3.5) (2026-03-15)
+
+
+### Bug Fixes
+
+* add media-tracks package ([e66095a](https://github.com/startechguru/media-elements/commit/e66095a88ec555776a5ac2edb8891b33600bdd07))
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* release media-tracks patch, fix missing dist ([f517a16](https://github.com/startechguru/media-elements/commit/f517a16fda62dd4a6c6eb928411f2776a50aca84))
+* renaming track-event to change-event ([#186](https://github.com/startechguru/media-elements/issues/186)) ([7a58466](https://github.com/startechguru/media-elements/commit/7a584662640adf47dae3290da5eeac6c3f3b493b))
+* upgrade dependencies ([#24](https://github.com/startechguru/media-elements/issues/24)) ([3b275d5](https://github.com/startechguru/media-elements/commit/3b275d58e6ac24db8bb1b9309b477e9ee13e3f1e))
+
 ## [0.3.4](https://github.com/muxinc/media-elements/compare/media-tracks@0.3.3...media-tracks@0.3.4) (2025-11-07)
 
 

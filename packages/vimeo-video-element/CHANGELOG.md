@@ -5,6 +5,41 @@
 [1]: https://www.npmjs.com/package/vimeo-video-element?activeTab=versions
 
 
+## [1.7.0](https://github.com/startechguru/media-elements/compare/vimeo-video-element-v1.6.3...vimeo-video-element@1.7.0) (2026-03-15)
+
+
+### Features
+
+* add better CJS + types support ([#66](https://github.com/startechguru/media-elements/issues/66)) ([7077bfb](https://github.com/startechguru/media-elements/commit/7077bfb7b1934a97f1b0f037641b04b0679b869d)), closes [#44](https://github.com/startechguru/media-elements/issues/44)
+* add config property to vimeo-video ([#88](https://github.com/startechguru/media-elements/issues/88)) ([d634687](https://github.com/startechguru/media-elements/commit/d634687800487347097762c56183d041dd38779c))
+* add SSR to vimeo-video-element ([3b958a8](https://github.com/startechguru/media-elements/commit/3b958a87c1ff0789168564abfeae282cb8df3c0b))
+* media elements arise 🌱 ([ce7be7d](https://github.com/startechguru/media-elements/commit/ce7be7d8cfff3f286ab1d6970be88754a32e2540))
+* use ce-la-react, fix React 19 issues ([#61](https://github.com/startechguru/media-elements/issues/61)) ([c4b12c6](https://github.com/startechguru/media-elements/commit/c4b12c650462f1d76fafa575b830bbcc7e59a770))
+* Vimeo fullscreen & PiP via API to avoid Apple iframe restriction ([#122](https://github.com/startechguru/media-elements/issues/122)) ([65df597](https://github.com/startechguru/media-elements/commit/65df597005d36cdf93165f6c7f17221d65f85e93))
+* **vimeo:** add TextTrack support using Vimeo API and add media-tracks integration ([#163](https://github.com/startechguru/media-elements/issues/163)) ([0e1a085](https://github.com/startechguru/media-elements/commit/0e1a085bb3eb719c795a9367d8d06956568de4c1))
+
+
+### Bug Fixes
+
+* add React SSR in cloudflare-video-element ([40ce5f4](https://github.com/startechguru/media-elements/commit/40ce5f4eae45a12b8050f04f3a71d45cc2ef797d))
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* correct url generation for vimeo events ([#183](https://github.com/startechguru/media-elements/issues/183)) ([c987209](https://github.com/startechguru/media-elements/commit/c9872092f649eda4a081c825615e2cc9087f34c6))
+* Match params for unlisted videos ([#43](https://github.com/startechguru/media-elements/issues/43)) ([e1a7a8b](https://github.com/startechguru/media-elements/commit/e1a7a8b2377d420483a755fe6821ebd6029c7aff))
+* state issues ([8213a83](https://github.com/startechguru/media-elements/commit/8213a837b21d65f7c238f8426b502bffa7094ce4))
+* support for unlisted Vimeo videos ([#195](https://github.com/startechguru/media-elements/issues/195)) ([6165135](https://github.com/startechguru/media-elements/commit/6165135079dae8dd6547db811bafeac3ea17c25b))
+* update build-react-wrapper script ([be060f2](https://github.com/startechguru/media-elements/commit/be060f21796a46468b181b0781734f7ea17b0c19))
+* update MATCH_SRC to include vimeo/event/:id URLs. ([#159](https://github.com/startechguru/media-elements/issues/159)) ([eaa9524](https://github.com/startechguru/media-elements/commit/eaa952427deab2958a28292dc7279877b203d786))
+* upgrade dependencies ([#130](https://github.com/startechguru/media-elements/issues/130)) ([27fde84](https://github.com/startechguru/media-elements/commit/27fde8426084d9d65af09c1f978959debea8ba78))
+* Vimeo config w/ React SSR + types ([#94](https://github.com/startechguru/media-elements/issues/94)) ([a63fdb6](https://github.com/startechguru/media-elements/commit/a63fdb617053cd3796a349517223a305581e4f64))
+* vimeo setter error due to nil value ([2685971](https://github.com/startechguru/media-elements/commit/26859718f04aec82ebe062ce80f72b43287a1ec8))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * build-react-wrapper bumped from ^0.2.4 to ^0.3.0
+
 ## [1.6.3](https://github.com/muxinc/media-elements/compare/vimeo-video-element@1.6.2...vimeo-video-element@1.6.3) (2025-12-08)
 
 

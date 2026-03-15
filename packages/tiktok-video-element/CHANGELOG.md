@@ -1,5 +1,27 @@
 # Changelog
 
+## [0.2.0](https://github.com/startechguru/media-elements/compare/tiktok-video-element-v0.1.2...tiktok-video-element@0.2.0) (2026-03-15)
+
+
+### Features
+
+* Create TikTok Video Element ([#133](https://github.com/startechguru/media-elements/issues/133)) ([#145](https://github.com/startechguru/media-elements/issues/145)) ([1bd97d5](https://github.com/startechguru/media-elements/commit/1bd97d5ed130db6a8989e095cabd1ac1ef9867d8))
+
+
+### Bug Fixes
+
+* Add share URLs to TikTok pattern matching ([#150](https://github.com/startechguru/media-elements/issues/150)) ([e28349d](https://github.com/startechguru/media-elements/commit/e28349d9776a5338c3e80ff5e5875fcc8f7f2e04))
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* Only handle messages from the corresponding iframe ([#156](https://github.com/startechguru/media-elements/issues/156)) ([ae83ca4](https://github.com/startechguru/media-elements/commit/ae83ca4ec2acd1a60c296f8963f71a016b27fee4))
+* Twitch issue with message handling ([39a763b](https://github.com/startechguru/media-elements/commit/39a763ba2ae8a654029090f932a082ab74c13dff))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * devDependencies
+    * build-react-wrapper bumped from ^0.2.4 to ^0.3.0
+
 ## [0.1.2](https://github.com/muxinc/media-elements/compare/tiktok-video-element@0.1.1...tiktok-video-element@0.1.2) (2025-11-25)
 
 

@@ -5,6 +5,37 @@
 [1]: https://www.npmjs.com/package/dash-video-element?activeTab=versions
 
 
+## [0.4.0](https://github.com/startechguru/media-elements/compare/dash-video-element-v0.3.1...dash-video-element@0.4.0) (2026-03-15)
+
+
+### Features
+
+* : Enable multiple renditions in dash video element ([#148](https://github.com/startechguru/media-elements/issues/148)) ([06fdf50](https://github.com/startechguru/media-elements/commit/06fdf50a600b9c00fb989b93d42379e5af9136b0))
+* add better CJS + types support ([#66](https://github.com/startechguru/media-elements/issues/66)) ([7077bfb](https://github.com/startechguru/media-elements/commit/7077bfb7b1934a97f1b0f037641b04b0679b869d)), closes [#44](https://github.com/startechguru/media-elements/issues/44)
+* add SSR to hls and dash video element ([6a67852](https://github.com/startechguru/media-elements/commit/6a67852f456911d5770acdcae7ff3f85639cc84e))
+* Add support for MPD Tiles of thumbnail images in &lt;dash-video/&gt; element ([#177](https://github.com/startechguru/media-elements/issues/177)) ([530d5ad](https://github.com/startechguru/media-elements/commit/530d5ad2af0ab75f5bf9d74548115b803af2ad35))
+* media elements arise 🌱 ([ce7be7d](https://github.com/startechguru/media-elements/commit/ce7be7d8cfff3f286ab1d6970be88754a32e2540))
+* upgrade dash.js ([#79](https://github.com/startechguru/media-elements/issues/79)) ([d7789ed](https://github.com/startechguru/media-elements/commit/d7789edbbd3eae4b0f36603f35b0ad5a306bb86d))
+* use ce-la-react, fix React 19 issues ([#61](https://github.com/startechguru/media-elements/issues/61)) ([c4b12c6](https://github.com/startechguru/media-elements/commit/c4b12c650462f1d76fafa575b830bbcc7e59a770))
+
+
+### Bug Fixes
+
+* add React SSR in cloudflare-video-element ([40ce5f4](https://github.com/startechguru/media-elements/commit/40ce5f4eae45a12b8050f04f3a71d45cc2ef797d))
+* correct commit message format for volumechange youtube ([#179](https://github.com/startechguru/media-elements/issues/179)) ([#188](https://github.com/startechguru/media-elements/issues/188)) ([2bf5129](https://github.com/startechguru/media-elements/commit/2bf5129c08d06049c3b63d0fac01be8d15aab61c))
+* update build-react-wrapper script ([be060f2](https://github.com/startechguru/media-elements/commit/be060f21796a46468b181b0781734f7ea17b0c19))
+* upgrade dependencies ([#130](https://github.com/startechguru/media-elements/issues/130)) ([27fde84](https://github.com/startechguru/media-elements/commit/27fde8426084d9d65af09c1f978959debea8ba78))
+
+
+### Dependencies
+
+* The following workspace dependencies were updated
+  * dependencies
+    * custom-media-element bumped from ^1.4.5 to ^1.5.0
+    * media-tracks bumped from ^0.3.4 to ^0.3.5
+  * devDependencies
+    * build-react-wrapper bumped from ^0.2.4 to ^0.3.0
+
 ## [0.3.1](https://github.com/muxinc/media-elements/compare/dash-video-element@0.3.0...dash-video-element@0.3.1) (2025-11-25)
 
 
